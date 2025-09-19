@@ -36,9 +36,9 @@ p{
 div{
     display: inline-block;
     border: #000000;
-    border-width: 2px;
-    border-style: solid;
-    margin: 20px 10px 10px 70px;
+    border-width: 2px solid;
+    border-radius: 10px;
+    margin: 20px 10px 20px 70px;
 }
 
 div img{
@@ -54,5 +54,8 @@ div p{
     margin-left: 150px;
 }
 
-
+div:hover{
+    box-shadow: 0 0 10px #151515;
+    transform: scale(1.05);
+}
 
